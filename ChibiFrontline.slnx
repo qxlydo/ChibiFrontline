@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="ChibiFrontline/ChibiFrontline.vcxproj" />
+  <Project Path="ChibiFrontline/ChibiFrontline.vcxproj" Id="8b5c96fa-d7dc-493c-9cc5-abd241d9e06b" />
 </Solution>
