@@ -3,7 +3,6 @@
 #include <SDL3/SDL_main.h>
 #include "Game.h"
 #include "Unit.h"
-#include <memory>
 
 Game game;
 
